@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+I'm Muturi, a data science student based in Nairobi 
+
+I'm currently learning the mathematical and computational foundations of data science 
+
+I'm also exploring the world of linux and ricing linux 
+
+My main tech stack is python, R, JSONC and CSS 
+
+
 <!--
 **MrMutMan06/MrMutMan06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
