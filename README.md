@@ -8,6 +8,8 @@ I'm also exploring the world of linux and ricing linux
 
 My main tech stack is python, R, JSONC and CSS 
 
+You can reach my at https://www.linkedin.com/in/aaron-muturi-79b6343ba/
+
 
 <!--
 **MrMutMan06/MrMutMan06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
