@@ -6,7 +6,7 @@ I'm currently learning the mathematical and computational foundations of data sc
 
 I'm also exploring the world of linux and ricing linux 
 
-My main tech stack is python, R, JSONC and CSS 
+My main tech stack is python, R, SQL, JSONC and CSS 
 
 You can reach my at https://www.linkedin.com/in/aaron-muturi-79b6343ba/
 
