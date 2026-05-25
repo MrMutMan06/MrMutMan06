@@ -8,7 +8,7 @@ I'm also exploring the world of linux and ricing linux
 
 My main tech stack is python, R, SQL, JSONC and CSS 
 
-You can reach my at https://www.linkedin.com/in/aaron-muturi-79b6343ba/
+You can reach me at https://www.linkedin.com/in/aaron-muturi-79b6343ba/
 
 
 <!--
